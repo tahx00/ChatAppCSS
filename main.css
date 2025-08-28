@@ -1,0 +1,239 @@
+body {
+  margin: 0;
+  font-size: 1em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #f5f3f8;
+}
+.purple {
+  height: 87vh;
+  width: 40%;
+  background: linear-gradient(to bottom left, #cc41ff, #923afe);
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+  position: relative;
+}
+.phonecontainer {
+  height: 488px;
+  max-width: 198.54px;
+  position: absolute;
+  bottom: 40px;
+  right: -190px;
+  padding: 10px;
+  display: flex;
+  align-items: flex-end;
+}
+.phone {
+  width: 100%;
+  height: 77%;
+  background-color: #f5f3f8;
+  border-radius: 15px;
+  padding: 7px;
+  overflow: scroll;
+  overflow-x: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.chat-area {
+  flex-grow: 1;
+  overflow-y: auto; /* Scrollable chat area */
+  padding: 10px;
+}
+.phone header {
+  background: linear-gradient(to left, #cc41ff, #923afe);
+  height: 60px;
+  border-bottom-left-radius: 3px;
+  border-bottom-right-radius: 3px;
+  border-top-right-radius: 15px;
+  border-top-left-radius: 15px;
+  margin-bottom: 7px;
+}
+.whiteone {
+  width: 70%;
+  margin: 0 auto;
+  height: 20px;
+  border-radius: 15px;
+  background-color: #f5f3f8;
+  position: relative;
+  bottom: 5px;
+}
+#akk {
+  color: white;
+  font-family: cursive;
+  font-weight: bold;
+  font-size: 20px;
+  position: relative;
+  bottom: 3px;
+}
+.headerinfo {
+  padding: 0 2px 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #efe7e7;
+}
+.avatar {
+  border-radius: 50%;
+  border: 2px solid rgb(40, 192, 63);
+  height: 20px;
+  width: 20px;
+}
+#big {
+  font-size: 13px;
+  display: block;
+  position: relative;
+  top: 4px;
+}
+#small {
+  font-size: 8px;
+  position: relative;
+  bottom: 4px;
+}
+#dotss {
+  border: none;
+  margin-left: 30px;
+}
+.bubleholder {
+  margin: 3px 0 5px 0;
+  height: 75px;
+  width: 120px;
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: column;
+  gap: 5px;
+}
+.buble {
+  height: 38%;
+  width: 90%;
+  margin: 0 auto;
+  background-color: #ede4f4;
+  border-radius: 10px;
+  padding: 4px 7px;
+  color: #923afe;
+  font-size: 0.6em;
+  font-weight: 600;
+}
+#s2 {
+  height: 140px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+#pics {
+  width: 70%;
+  margin: 0;
+  height: 45px;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly;
+  background-color: transparent;
+}
+#custemer {
+  width: 60%;
+  height: fit-content;
+  margin: 0;
+  color: black;
+  padding: 5px;
+  padding-left: 8px;
+}
+#dogs {
+  height: 45px;
+  width: 30%;
+  border-radius: 14px;
+}
+#down {
+  margin: 0;
+  height: fit-content;
+}
+#price {
+  margin-top: 9px;
+  width: 88%;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: flex-start;
+}
+#prix {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #cc41ff, #923afe);
+  color: white;
+
+  padding: 4px 10px;
+}
+.pricee {
+  font-size: 1.8em;
+  display: inline-block;
+  margin-left: 20px;
+}
+.priceee {
+  font-size: 1.8em;
+  display: inline-block;
+  margin-left: 37px;
+}
+.option input[type="radio"] {
+  border: 0.3px solid gray;
+}
+.option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+footer {
+  background-color: #fff;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  position: sticky; /* Sticks to the bottom of .phone */
+  bottom: 5px;
+  width: 86%;
+  height: 20px;
+  border-radius: 15px;
+  display: flex;
+  padding: 7px;
+  border: 1px solid rgb(198, 193, 193);
+}
+#inp {
+  border-radius: 10px;
+  border: 1px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #c2bfc4;
+  font-size: 0.8em;
+  font-weight: lighter;
+  position: relative;
+}
+.bottom {
+  position: absolute;
+  right: 6px;
+  border-radius: 50%;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  background-color: #3e2653;
+}
+.sidewriting {
+  margin: 20% 4% 10% 0;
+  padding: 30px;
+}
+#bigtextt {
+  font-size: 2em;
+  display: block;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #3e2653;
+}
+#smalltextt {
+  color: grey;
+}
